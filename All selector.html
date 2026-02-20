@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>CSS</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #27E0F5;
+            color: #1F0EAB;
+        }
+
+        h1 {
+            color: #084AFF;
+        }
+
+        a {
+            color: #0C33A8;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+
+        /* child selector */
+        ul>li {
+            font-weight: bold;
+            color: #ffffff;
+            text-shadow: 2px 3px 5px #010a24;
+        }
+
+        /* sibling selector*/
+        ul+p {
+            background-color:#00ffbf ;
+            color:#3B55A1;
+            padding: 10px;
+            border-radius:5px ;
+        }
+        ul li:hover{
+            color:#004A39 ;
+            background-color:#10E3B2;
+        }
+        a:hover{
+            color:#004A39 ;
+            background-color:#10E3B2;
+            transform: scale(1.2);
+        }
+
+        ul li:nth-child(3){
+            color:#05ebb5 ;
+            background-color:#095441 ;
+        }
+        p:not(:first of :first-of-type){
+            text-decoration: underline;
+        }
+        ul li::before{
+            content:"⚽" ;
+        }
+        a::after{
+            content:"🎇" ;
+        }
+        p::first-letter{
+            font-size:200% ;
+            color:#034112 ;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to the Space Explorer's Club</h1>
+
+    <ul>
+
+        <li>Moon Missions</li>
+
+        <li>Mars Rovers</li>
+
+        <li>International Space Station</li>
+
+        <li>Telescopes and Stars</li>
+
+        <li>Black Holes Mysteries</li>
+
+    </ul>
+
+    <p>Space exploration has always captivated human imagination. It's a journey to the unknown!</p>
+
+    <p>From the Moon to distant galaxies, we continue to explore the vastness of space.</p>
+
+    <a href="#">Join our Mission</a>
+
+    <a href="#">Latest Space News</a>
+
+    <a href="#">Gallery of the Universe</a></h1>
+</body>
+
+</html>
